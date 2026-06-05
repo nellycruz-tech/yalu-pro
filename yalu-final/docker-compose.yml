@@ -47,7 +47,7 @@ services:
     networks:
       - yalu-network
     volumes:
-      - ./yalu-backend/media:/app/media
+      - ./backup/media:/app/media
       - ./yalu-backend/firebase_credentials.json:/app/firebase_credentials.json:ro
 
   nginx:
